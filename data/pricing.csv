@@ -1,0 +1,9 @@
+event_type,city,guests,category,price
+wedding,Bangalore,200,catering,200000
+wedding,Bangalore,300,catering,280000
+wedding,Bangalore,150,photography,80000
+wedding,Bangalore,250,photography,120000
+birthday,Bangalore,50,decoration,30000
+birthday,Bangalore,100,decoration,60000
+corporate,Bangalore,200,venue,300000
+corporate,Bangalore,300,venue,500000

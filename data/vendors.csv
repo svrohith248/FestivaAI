@@ -1,0 +1,9 @@
+vendor_id,category,city,price,rating,tags
+1,photography,Bangalore,80000,4.5,traditional
+2,photography,Bangalore,120000,4.8,luxury
+3,catering,Bangalore,250000,4.6,veg
+4,catering,Bangalore,300000,4.7,veg_nonveg
+5,decoration,Bangalore,150000,4.4,floral
+6,decoration,Bangalore,200000,4.7,theme
+7,venue,Bangalore,400000,4.5,banquet
+8,venue,Bangalore,600000,4.8,luxury

@@ -1,0 +1,26 @@
+st.markdown(
+    f"""
+    <div style='padding:15px;border-radius:10px;
+    background:#1c1c1c;
+    color:white;
+    border:1px solid #333;
+    margin-bottom:10px'>
+    
+    <b>Vendor {q['vendor_id']}</b><br><br>
+
+    💸 Price: ₹{q['vendor_price']}<br>
+    📊 Market: ₹{q['market_estimate']}<br>
+    📉 Difference: {q['difference_percent']}%<br><br>
+
+    <b style='color:{color}'>{q['status']}</b><br>
+    💡 {q['negotiation']}
+
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
+if q["status"] == "good deal":
+    color = "#00FFAA"
+else:
+    color = "#FF4B4B"
